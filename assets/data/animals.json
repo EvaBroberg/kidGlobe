@@ -1,0 +1,478 @@
+[
+  {
+    "id": "african_lion",
+    "name": "Lion",
+    "continentId": "africa",
+    "species": "Panthera leo",
+    "facts": [
+      "Lions are the only cats that live in groups called prides.",
+      "A lion's roar can be heard from five miles away!",
+      "Male lions have big fluffy manes around their heads."
+    ],
+    "mapX": 0.55,
+    "mapY": 0.45,
+    "modelAsset": "assets/models/animals/lion.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Lion",
+    "habitatNote": "African savannas and grasslands"
+  },
+  {
+    "id": "african_elephant",
+    "name": "African Elephant",
+    "continentId": "africa",
+    "species": "Loxodonta africana",
+    "facts": [
+      "African elephants are the largest land animals on Earth.",
+      "They use their long trunks to drink water and grab food.",
+      "Elephants love to play in mud to keep cool!"
+    ],
+    "mapX": 0.45,
+    "mapY": 0.55,
+    "modelAsset": "assets/models/animals/elephant.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "African Elephant",
+    "habitatNote": "Sub-Saharan African forests and savannas"
+  },
+  {
+    "id": "giraffe",
+    "name": "Giraffe",
+    "continentId": "africa",
+    "species": "Giraffa camelopardalis",
+    "facts": [
+      "Giraffes are the tallest animals in the world!",
+      "Their long necks help them eat leaves from tall trees.",
+      "Every giraffe has a unique pattern, like a fingerprint."
+    ],
+    "mapX": 0.6,
+    "mapY": 0.65,
+    "modelAsset": "assets/models/animals/giraffe.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Giraffe",
+    "habitatNote": "African savannas"
+  },
+  {
+    "id": "zebra",
+    "name": "Zebra",
+    "continentId": "africa",
+    "species": "Equus quagga",
+    "facts": [
+      "Every zebra has its own unique stripe pattern.",
+      "Zebras live in groups called herds to stay safe.",
+      "Their stripes may help confuse biting flies!"
+    ],
+    "mapX": 0.35,
+    "mapY": 0.7,
+    "modelAsset": "assets/models/animals/zebra.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Zebra",
+    "habitatNote": "East and southern African grasslands"
+  },
+  {
+    "id": "emperor_penguin",
+    "name": "Emperor Penguin",
+    "continentId": "antarctica",
+    "species": "Aptenodytes forsteri",
+    "facts": [
+      "Emperor penguins are the tallest of all penguins.",
+      "Penguin dads keep eggs warm on their feet for months!",
+      "They can dive deeper than any other bird."
+    ],
+    "mapX": 0.35,
+    "mapY": 0.4,
+    "modelAsset": "assets/models/animals/penguin.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Emperor Penguin",
+    "habitatNote": "Antarctic ice and surrounding ocean"
+  },
+  {
+    "id": "leopard_seal",
+    "name": "Leopard Seal",
+    "continentId": "antarctica",
+    "species": "Hydrurga leptonyx",
+    "facts": [
+      "Leopard seals have spots like a leopard!",
+      "They are one of the top predators in Antarctica.",
+      "They can swim very fast under the ice."
+    ],
+    "mapX": 0.65,
+    "mapY": 0.4,
+    "modelAsset": "assets/models/animals/leopard_seal.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Leopard Seal",
+    "habitatNote": "Antarctic and sub-Antarctic waters"
+  },
+  {
+    "id": "orca",
+    "name": "Orca",
+    "continentId": "antarctica",
+    "species": "Orcinus orca",
+    "facts": [
+      "Orcas are also called killer whales, but they are actually dolphins!",
+      "They live in family groups called pods.",
+      "Orcas are very smart and talk to each other with clicks and whistles."
+    ],
+    "mapX": 0.5,
+    "mapY": 0.6,
+    "modelAsset": "assets/models/animals/orca.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Orca",
+    "habitatNote": "Southern Ocean around Antarctica"
+  },
+  {
+    "id": "snow_petrel",
+    "name": "Snow Petrel",
+    "continentId": "antarctica",
+    "species": "Pagodroma nivea",
+    "facts": [
+      "Snow petrels are pure white birds that live in Antarctica.",
+      "They build nests on rocky cliffs in the ice.",
+      "They can live for over 20 years!"
+    ],
+    "mapX": 0.5,
+    "mapY": 0.3,
+    "modelAsset": "assets/models/animals/snow_petrel.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Snow Petrel",
+    "habitatNote": "Antarctic coasts and islands"
+  },
+  {
+    "id": "tiger",
+    "name": "Tiger",
+    "continentId": "asia",
+    "species": "Panthera tigris",
+    "facts": [
+      "Tigers are the biggest wild cats in the world!",
+      "Every tiger has unique stripes, just like your fingerprints.",
+      "Tigers love to swim and play in water."
+    ],
+    "mapX": 0.65,
+    "mapY": 0.55,
+    "modelAsset": "assets/models/animals/tiger.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Tiger",
+    "habitatNote": "South and Southeast Asian forests"
+  },
+  {
+    "id": "giant_panda",
+    "name": "Giant Panda",
+    "continentId": "asia",
+    "species": "Ailuropoda melanoleuca",
+    "facts": [
+      "Giant pandas eat bamboo almost all day long!",
+      "Baby pandas are tiny and pink when they are born.",
+      "Pandas are very good at climbing trees."
+    ],
+    "mapX": 0.7,
+    "mapY": 0.4,
+    "modelAsset": "assets/models/animals/panda.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Giant Panda",
+    "habitatNote": "Mountain forests of central China"
+  },
+  {
+    "id": "orangutan",
+    "name": "Orangutan",
+    "continentId": "asia",
+    "species": "Pongo pygmaeus",
+    "facts": [
+      "Orangutans are very smart and can use tools!",
+      "They spend most of their lives high up in trees.",
+      "Baby orangutans stay with their moms for many years."
+    ],
+    "mapX": 0.8,
+    "mapY": 0.7,
+    "modelAsset": "assets/models/animals/orangutan.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Orangutan",
+    "habitatNote": "Rainforests of Borneo and Sumatra"
+  },
+  {
+    "id": "asian_elephant",
+    "name": "Asian Elephant",
+    "continentId": "asia",
+    "species": "Elephas maximus",
+    "facts": [
+      "Asian elephants have smaller ears than African elephants.",
+      "They are very gentle and can be trained to help people.",
+      "Elephants never forget! They have amazing memories."
+    ],
+    "mapX": 0.5,
+    "mapY": 0.6,
+    "modelAsset": "assets/models/animals/asian_elephant.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Asian Elephant",
+    "habitatNote": "Forests of South and Southeast Asia"
+  },
+  {
+    "id": "red_fox",
+    "name": "Red Fox",
+    "continentId": "europe",
+    "species": "Vulpes vulpes",
+    "facts": [
+      "Red foxes have super hearing and can hear mice under the snow!",
+      "They use their big bushy tails to keep warm.",
+      "Fox babies are called kits or cubs."
+    ],
+    "mapX": 0.55,
+    "mapY": 0.5,
+    "modelAsset": "assets/models/animals/fox.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Red Fox",
+    "habitatNote": "Forests and countryside across Europe"
+  },
+  {
+    "id": "brown_bear",
+    "name": "Brown Bear",
+    "continentId": "europe",
+    "species": "Ursus arctos",
+    "facts": [
+      "Brown bears sleep through the whole winter!",
+      "They love to catch fish jumping in rivers.",
+      "Bear cubs are playful and love to wrestle."
+    ],
+    "mapX": 0.7,
+    "mapY": 0.35,
+    "modelAsset": "assets/models/animals/brown_bear.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Brown Bear",
+    "habitatNote": "Forests of Northern and Eastern Europe"
+  },
+  {
+    "id": "hedgehog",
+    "name": "Hedgehog",
+    "continentId": "europe",
+    "species": "Erinaceus europaeus",
+    "facts": [
+      "Hedgehogs have about 5,000 spines on their back!",
+      "They curl into a prickly ball when scared.",
+      "Hedgehogs come out mostly at night to find food."
+    ],
+    "mapX": 0.4,
+    "mapY": 0.55,
+    "modelAsset": "assets/models/animals/hedgehog.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Hedgehog",
+    "habitatNote": "Gardens and woodlands of Western Europe"
+  },
+  {
+    "id": "eurasian_lynx",
+    "name": "Eurasian Lynx",
+    "continentId": "europe",
+    "species": "Lynx lynx",
+    "facts": [
+      "The lynx has cute tufts of fur on the tips of its ears!",
+      "They are very sneaky hunters in snowy forests.",
+      "Lynx have big fluffy paws that work like snowshoes."
+    ],
+    "mapX": 0.65,
+    "mapY": 0.3,
+    "modelAsset": "assets/models/animals/lynx.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Eurasian Lynx",
+    "habitatNote": "Boreal forests of Northern Europe"
+  },
+  {
+    "id": "bison",
+    "name": "Bison",
+    "continentId": "north_america",
+    "species": "Bison bison",
+    "facts": [
+      "Bison are the largest land animals in North America!",
+      "They have thick, shaggy fur to stay warm in winter.",
+      "Baby bison are called red dogs because of their orange fur."
+    ],
+    "mapX": 0.45,
+    "mapY": 0.45,
+    "modelAsset": "assets/models/animals/bison.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Bison",
+    "habitatNote": "Great Plains of North America"
+  },
+  {
+    "id": "raccoon",
+    "name": "Raccoon",
+    "continentId": "north_america",
+    "species": "Procyon lotor",
+    "facts": [
+      "Raccoons have a black mask on their face like a little bandit!",
+      "They wash their food in water before eating it.",
+      "Raccoons are very clever and can open jars and doors."
+    ],
+    "mapX": 0.6,
+    "mapY": 0.5,
+    "modelAsset": "assets/models/animals/raccoon.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Raccoon",
+    "habitatNote": "Forests and cities across North America"
+  },
+  {
+    "id": "moose",
+    "name": "Moose",
+    "continentId": "north_america",
+    "species": "Alces alces",
+    "facts": [
+      "Moose are the largest members of the deer family.",
+      "Male moose grow huge antlers every year and then shed them!",
+      "Moose are great swimmers and love to eat water plants."
+    ],
+    "mapX": 0.35,
+    "mapY": 0.3,
+    "modelAsset": "assets/models/animals/moose.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Moose",
+    "habitatNote": "Boreal forests of Canada and northern US"
+  },
+  {
+    "id": "bald_eagle",
+    "name": "Bald Eagle",
+    "continentId": "north_america",
+    "species": "Haliaeetus leucocephalus",
+    "facts": [
+      "Bald eagles have white feathers on their head, not a bald head!",
+      "They build the biggest nests of any bird in North America.",
+      "Bald eagles can see fish in the water from way up high."
+    ],
+    "mapX": 0.55,
+    "mapY": 0.3,
+    "modelAsset": "assets/models/animals/bald_eagle.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Bald Eagle",
+    "habitatNote": "Near lakes and rivers across North America"
+  },
+  {
+    "id": "llama",
+    "name": "Llama",
+    "continentId": "south_america",
+    "species": "Lama glama",
+    "facts": [
+      "Llamas are friendly animals that hum to talk to each other!",
+      "They live high up in the Andes mountains.",
+      "Llamas have soft, fluffy wool that keeps them warm."
+    ],
+    "mapX": 0.35,
+    "mapY": 0.45,
+    "modelAsset": "assets/models/animals/llama.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Llama",
+    "habitatNote": "Andes mountains of South America"
+  },
+  {
+    "id": "jaguar",
+    "name": "Jaguar",
+    "continentId": "south_america",
+    "species": "Panthera onca",
+    "facts": [
+      "Jaguars are the biggest cats in South America!",
+      "They love to swim and are very good at it.",
+      "Jaguars have beautiful spotted coats called rosettes."
+    ],
+    "mapX": 0.55,
+    "mapY": 0.3,
+    "modelAsset": "assets/models/animals/jaguar.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Jaguar",
+    "habitatNote": "Amazon rainforest and Central American jungles"
+  },
+  {
+    "id": "capybara",
+    "name": "Capybara",
+    "continentId": "south_america",
+    "species": "Hydrochoerus hydrochaeris",
+    "facts": [
+      "Capybaras are the world's largest rodents!",
+      "They love to swim and can hold their breath underwater.",
+      "Capybaras are very friendly and other animals like to sit on them."
+    ],
+    "mapX": 0.6,
+    "mapY": 0.55,
+    "modelAsset": "assets/models/animals/capybara.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Capybara",
+    "habitatNote": "Rivers and wetlands of South America"
+  },
+  {
+    "id": "toucan",
+    "name": "Toucan",
+    "continentId": "south_america",
+    "species": "Ramphastos toco",
+    "facts": [
+      "Toucans have huge colorful beaks that are very light!",
+      "Their big beak helps them reach fruit on thin branches.",
+      "Toucans sleep by tucking their beak over their back."
+    ],
+    "mapX": 0.5,
+    "mapY": 0.25,
+    "modelAsset": "assets/models/animals/toucan.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Toucan",
+    "habitatNote": "Tropical forests of South America"
+  },
+  {
+    "id": "kangaroo",
+    "name": "Kangaroo",
+    "continentId": "australia",
+    "species": "Macropus rufus",
+    "facts": [
+      "Kangaroos can jump really far — up to 30 feet in one hop!",
+      "Baby kangaroos are called joeys and live in mom's pouch.",
+      "Kangaroos use their strong tail for balance."
+    ],
+    "mapX": 0.55,
+    "mapY": 0.5,
+    "modelAsset": "assets/models/animals/kangaroo.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Kangaroo",
+    "habitatNote": "Grasslands and open woodlands of Australia"
+  },
+  {
+    "id": "koala",
+    "name": "Koala",
+    "continentId": "australia",
+    "species": "Phascolarctos cinereus",
+    "facts": [
+      "Koalas sleep up to 22 hours a day!",
+      "They only eat eucalyptus leaves.",
+      "Koalas are not bears — they are marsupials with pouches."
+    ],
+    "mapX": 0.7,
+    "mapY": 0.45,
+    "modelAsset": "assets/models/animals/koala.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Koala",
+    "habitatNote": "Eucalyptus forests of eastern Australia"
+  },
+  {
+    "id": "wombat",
+    "name": "Wombat",
+    "continentId": "australia",
+    "species": "Vombatus ursinus",
+    "facts": [
+      "Wombats dig tunnels called burrows to live in.",
+      "Their poop is cube-shaped — how silly!",
+      "Wombats have a tough backside to protect their burrow."
+    ],
+    "mapX": 0.6,
+    "mapY": 0.65,
+    "modelAsset": "assets/models/animals/wombat.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Wombat",
+    "habitatNote": "Forests and mountains of southeastern Australia"
+  },
+  {
+    "id": "platypus",
+    "name": "Platypus",
+    "continentId": "australia",
+    "species": "Ornithorhynchus anatinus",
+    "facts": [
+      "The platypus has a duck bill, beaver tail, and otter feet!",
+      "It is one of very few mammals that lays eggs.",
+      "Platypuses can sense electricity to find food underwater."
+    ],
+    "mapX": 0.75,
+    "mapY": 0.6,
+    "modelAsset": "assets/models/animals/platypus.glb",
+    "thumbnailAsset": null,
+    "voiceLabel": "Platypus",
+    "habitatNote": "Rivers and streams of eastern Australia"
+  }
+]
